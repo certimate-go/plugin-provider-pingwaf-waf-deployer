@@ -1,0 +1,66 @@
+{
+  "provider_type": "pingwaf-waf",
+  "repository": "certimate-go/plugin-provider-pingwaf-waf-deployer",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "719f0938ec217babdf40d8b0e0f776fe09ad24d4",
+  "build_run_id": "49230511931",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5826277,
+      "sha256": "6a2d56c9b126152cf09f566ea5f40db4b0fc9cdca8e86f4b99c2235fb26a0693"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5481068,
+      "sha256": "7330b432790791671a4a2f43fd61c2ff1854ba67ddace236090b40829a3696c8"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5798247,
+      "sha256": "c92a2c948381a48f76b2e00403a72c6726340a3e2447b7e77c1cd30f8a5c05e7"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5510863,
+      "sha256": "87bf0d6b349034e8a44746dedacaf64b80d29fe958cb11bcc4556a8d0e96267b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5262161,
+      "sha256": "c973a044ff8a4e7857c6940894175010719fece8e3e8b7acff04f71abb39a7ba"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5610920,
+      "sha256": "f5335f5124daf48204d1d34a067e0434522190c8bdec1d38c3e2f7835a1b59f7"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5965501,
+      "sha256": "b1d1e7fab426e7fa25eac83e32372712b335df4ff265e4c96eb06c2c9ea32f25"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5348903,
+      "sha256": "0f32b54852697ad96d3628bc71514d7bb83d5e1409bbd3261ba045152eeabc54"
+    }
+  ]
+}
