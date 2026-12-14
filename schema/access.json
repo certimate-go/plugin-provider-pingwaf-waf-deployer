@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pingwaf",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "inputType": "url",
+        "labelKey": "plugin.pingwaf.access.serverUrl",
+        "placeholderKey": "plugin.pingwaf.access.serverUrl.placeholder",
+        "required": true,
+        "validateWhen": [
+          { "field": "serverUrl", "op": "ne", "values": [""], "validator": "url" }
+        ]
+      },
+      {
+        "name": "email",
+        "valueType": "text",
+        "labelKey": "plugin.pingwaf.access.email",
+        "required": true,
+        "validateWhen": [
+          {
+            "field": "email",
+            "op": "ne",
+            "values": [""],
+            "validator": "regex",
+            "params": { "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" }
+          }
+        ]
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.pingwaf.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.pingwaf.access.allowInsecureConnections",
+        "default": false
+      }
+    ]
+  }
+}

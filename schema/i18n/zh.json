@@ -1,0 +1,20 @@
+{
+  "plugin.pingwaf.name": "PingWAF",
+  "plugin.pingwaf-waf.name": "PingWAF",
+  "plugin.pingwaf-waf.description": "按证书中的域名自动匹配并替换 PingWAF 证书，支持未匹配时创建，也可指定证书 ID。",
+  "plugin.pingwaf.access.serverUrl": "PingWAF 服务地址",
+  "plugin.pingwaf.access.serverUrl.placeholder": "https://waf.example.com:9080",
+  "plugin.pingwaf.access.email": "面板登录邮箱",
+  "plugin.pingwaf.access.password": "面板登录密码",
+  "plugin.pingwaf.access.allowInsecureConnections": "跳过 TLS 证书校验",
+  "plugin.pingwaf-waf.deploy.target": "部署目标",
+  "plugin.pingwaf-waf.deploy.autoMatch": "自动匹配并替换",
+  "plugin.pingwaf-waf.deploy.byID": "替换指定证书",
+  "plugin.pingwaf-waf.deploy.autoCreate": "未匹配时自动创建",
+  "plugin.pingwaf-waf.deploy.autoCreate.help": "替换域名列表及顺序均相同的所有证书。新建的证书需在 PingWAF 中手动绑定站点。",
+  "plugin.pingwaf-waf.deploy.ids": "指定证书 ID",
+  "plugin.pingwaf-waf.deploy.ids.placeholder": "请输入证书 ID",
+  "plugin.pingwaf-waf.deploy.ids.help": "证书 ID 为 UUID，多个 ID 用半角分号隔开。",
+  "plugin.pingwaf-waf.deploy.ids.title": "证书 ID 列表",
+  "plugin.pingwaf-waf.deploy.ids.item": "每行一个证书 ID"
+}

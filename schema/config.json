@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pingwaf-waf",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "deployTarget",
+        "valueType": "select",
+        "labelKey": "plugin.pingwaf-waf.deploy.target",
+        "default": "auto_match",
+        "required": true,
+        "options": [
+          { "value": "auto_match", "labelKey": "plugin.pingwaf-waf.deploy.autoMatch" },
+          { "value": "certificate", "labelKey": "plugin.pingwaf-waf.deploy.byID" }
+        ]
+      },
+      {
+        "name": "autoCreateWhenNotMatch",
+        "valueType": "switch",
+        "labelKey": "plugin.pingwaf-waf.deploy.autoCreate",
+        "extraKey": "plugin.pingwaf-waf.deploy.autoCreate.help",
+        "default": true,
+        "dependencies": ["deployTarget"],
+        "visibleWhen": [
+          { "field": "deployTarget", "op": "eq", "values": ["auto_match"] }
+        ]
+      },
+      {
+        "name": "certificateIds",
+        "valueType": "multipleSplit",
+        "labelKey": "plugin.pingwaf-waf.deploy.ids",
+        "placeholderKey": "plugin.pingwaf-waf.deploy.ids.placeholder",
+        "extraKey": "plugin.pingwaf-waf.deploy.ids.help",
+        "modalTitleKey": "plugin.pingwaf-waf.deploy.ids.title",
+        "modalPlaceholderKey": "plugin.pingwaf-waf.deploy.ids.item",
+        "separator": ";",
+        "default": "",
+        "dependencies": ["deployTarget"],
+        "visibleWhen": [
+          { "field": "deployTarget", "op": "eq", "values": ["certificate"] }
+        ],
+        "requiredWhen": [
+          { "field": "deployTarget", "op": "eq", "values": ["certificate"] }
+        ],
+        "validateWhen": [
+          {
+            "field": "deployTarget",
+            "op": "eq",
+            "values": ["certificate"],
+            "validator": "regex",
+            "params": {
+              "pattern": "^(?:\\s*[a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}\\s*(?:;(?=.)|$))+$"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

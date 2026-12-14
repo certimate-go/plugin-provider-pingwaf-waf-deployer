@@ -1,0 +1,20 @@
+{
+  "plugin.pingwaf.name": "PingWAF",
+  "plugin.pingwaf-waf.name": "PingWAF",
+  "plugin.pingwaf-waf.description": "Create or replace PingWAF certificates by DNS names or certificate IDs.",
+  "plugin.pingwaf.access.serverUrl": "PingWAF server URL",
+  "plugin.pingwaf.access.serverUrl.placeholder": "https://waf.example.com:9080",
+  "plugin.pingwaf.access.email": "Console email",
+  "plugin.pingwaf.access.password": "Console password",
+  "plugin.pingwaf.access.allowInsecureConnections": "Skip TLS certificate verification",
+  "plugin.pingwaf-waf.deploy.target": "Deployment target",
+  "plugin.pingwaf-waf.deploy.autoMatch": "Automatically match and replace certificates",
+  "plugin.pingwaf-waf.deploy.byID": "Replace certificates by ID",
+  "plugin.pingwaf-waf.deploy.autoCreate": "Create a certificate if none match",
+  "plugin.pingwaf-waf.deploy.autoCreate.help": "Replaces all certificates with the same DNS names in the same order. Bind new certificates to sites in PingWAF.",
+  "plugin.pingwaf-waf.deploy.ids": "Certificate IDs",
+  "plugin.pingwaf-waf.deploy.ids.placeholder": "Enter certificate IDs",
+  "plugin.pingwaf-waf.deploy.ids.help": "Separate certificate UUIDs with semicolons.",
+  "plugin.pingwaf-waf.deploy.ids.title": "Certificate ID list",
+  "plugin.pingwaf-waf.deploy.ids.item": "One certificate ID per line"
+}

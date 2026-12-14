@@ -1,0 +1,14 @@
+{
+  "provider_type": "pingwaf-waf",
+  "access_provider_type": "pingwaf",
+  "binary": "pingwaf-waf.exe",
+  "capability": "deploy",
+  "category": "firewall",
+  "display_name_key": "plugin.pingwaf-waf.name",
+  "description": "Create or replace PingWAF certificates by DNS names or certificate IDs.",
+  "icon": "pingwaf.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "usages": ["hosting"],
+  "version": "0.1.0"
+}
